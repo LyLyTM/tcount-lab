@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tcount-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of parity-table T-count optimization: GF(2) nullspace dependency dropping and candidate pair partitioning"
+requires-python = ">=3.10"
